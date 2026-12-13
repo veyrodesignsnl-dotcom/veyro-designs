@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Salon Lumière | Kapsalon in Zaandam (demo door VEYRO Designs)</title>
+<meta name="description" content="Demo van een moderne, warme kapsalon-website, ontworpen door VEYRO Designs. Een fictief concept.">
+<meta name="theme-color" content="#f4e9df">
+<style>
+:root{--bg:#f7efe6;--card:#fffaf4;--ink:#3a241b;--mut:#6f5a4f;--ac:#a4583a;--ac2:#d9a47c;--line:rgba(58,36,27,.15);--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.65 var(--sans);overflow-x:hidden}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;margin:0}p{margin:0}a{color:inherit}
+.wrap{width:min(1100px,100% - 2.5rem);margin-inline:auto}section{padding:clamp(3.5rem,9vw,6.5rem) 0}
+.eyebrow{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ac);margin-bottom:.8rem}
+h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:1rem}.lead{color:var(--mut);max-width:56ch}
+header{position:sticky;top:0;z-index:20;background:rgba(247,239,230,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:var(--serif);font-size:1.4rem;letter-spacing:.14em;text-decoration:none}.logo em{color:var(--ac)}
+nav ul{display:flex;gap:1.6rem;list-style:none;margin:0;padding:0;align-items:center}nav a{text-decoration:none;font-size:.95rem}nav a:hover{color:var(--ac)}
+.btn{display:inline-block;padding:.85rem 1.6rem;border-radius:999px;background:var(--ac);color:#fff;text-decoration:none;font-weight:600;border:0;cursor:pointer;font:inherit;font-weight:600;transition:transform .25s,background .25s}
+.btn:hover{transform:translateY(-2px);background:#8b472c}.btn.line{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}.btn.line:hover{background:var(--ink);color:var(--bg)}
+nav .btn{padding:.55rem 1.2rem;color:#fff}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;background:none;cursor:pointer}.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:5px auto}
+.hero{position:relative;min-height:calc(100svh - 68px);display:flex;align-items:center;overflow:hidden;color:#fff8f0;background:linear-gradient(115deg,rgba(40,22,15,.88) 15%,rgba(40,22,15,.35) 70%),radial-gradient(60% 80% at 80% 30%,#d9a47c,transparent 60%),linear-gradient(160deg,#7a3f27,#2b170f)}
+.hero svg{position:absolute;right:-4%;bottom:-6%;width:min(620px,70vw);opacity:.35}
+.hero .wrap{position:relative;padding:4rem 0}.hero h1{font-size:clamp(2.6rem,7.5vw,5.6rem);max-width:12ch}.hero p{margin:1.4rem 0 2rem;max-width:46ch;font-size:1.2rem;opacity:.9}
+.hero .btn.line{color:#fff8f0;border-color:#fff8f0}.hero .btn.line:hover{background:#fff8f0;color:var(--ink)}.row{display:flex;gap:1rem;flex-wrap:wrap}
+.grid{display:grid;gap:1.2rem;margin-top:2.4rem}.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:1.8rem;transition:transform .3s,box-shadow .3s}.card:hover{transform:translateY(-4px);box-shadow:0 20px 40px -26px rgba(58,36,27,.5)}
+.card h3{font-size:1.45rem;margin-bottom:.4rem;color:var(--ac)}.card p{color:var(--mut);font-size:.98rem}
+.prices{max-width:760px;margin-top:2.2rem}.pr{display:flex;align-items:baseline;gap:.8rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.pr b{font-family:var(--serif);font-weight:500;font-size:1.25rem}.pr small{color:var(--mut)}.pr i{flex:1;border-bottom:1px dotted var(--mut);transform:translateY(-4px)}.pr span{font-family:var(--serif);font-size:1.25rem;color:var(--ac)}
+.alt{background:#efdfd0}.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.portrait{aspect-ratio:4/5;border-radius:200px 200px 24px 24px;background:radial-gradient(70% 50% at 50% 30%,#e8c3a0,transparent 70%),linear-gradient(170deg,#c98a63,#6b3722);position:relative;overflow:hidden}
+.portrait svg{position:absolute;inset:auto 0 0 0;width:100%;opacity:.5}
+.facts{display:flex;gap:2rem;margin-top:1.6rem;flex-wrap:wrap}.facts b{display:block;font:500 2.2rem var(--serif);color:var(--ac)}.facts span{font-size:.85rem;color:var(--mut)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:2.4rem}.gal div{aspect-ratio:1;border-radius:16px;position:relative;overflow:hidden;transition:transform .4s}.gal div:hover{transform:scale(1.03)}
+.gal div:nth-child(1){grid-column:span 2;grid-row:span 2;aspect-ratio:auto;background:linear-gradient(150deg,#c98a63,#5d2f1c)}.gal div:nth-child(2){background:linear-gradient(150deg,#e8c9a8,#b9764d)}.gal div:nth-child(3){background:linear-gradient(150deg,#8c4a30,#3b1d12)}.gal div:nth-child(4){background:linear-gradient(150deg,#f0d8bf,#d9a47c)}.gal div:nth-child(5){background:linear-gradient(150deg,#a4583a,#e0b08a)}.gal div:nth-child(6){background:linear-gradient(150deg,#d9a47c,#6b3722)}
+.gal span{position:absolute;left:12px;bottom:10px;color:#fff;font-size:.8rem;letter-spacing:.1em;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.hours{list-style:none;padding:0;margin:1.4rem 0 0}.hours li{display:flex;justify-content:space-between;padding:.7rem 0;border-bottom:1px solid var(--line)}.hours li.today{color:var(--ac);font-weight:700}.hours .closed{color:var(--mut)}
+.info p{margin-top:.6rem}.info a{color:var(--ac)}
+form{display:grid;gap:1rem;margin-top:1.6rem}label{font-size:.9rem;font-weight:600;display:grid;gap:.3rem}
+input,select,textarea{font:inherit;padding:.75rem 1rem;border:1px solid var(--line);border-radius:12px;background:#fff;min-height:46px;width:100%}input:focus,select:focus,textarea:focus{outline:2px solid var(--ac)}
+#msg{min-height:1.4em;color:var(--ac);font-weight:600}
+footer{background:#2b170f;color:rgba(255,248,240,.7);padding:1.8rem 0;font-size:.88rem}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}footer a{color:#e8c3a0}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}.rv.in{opacity:1;transform:none}
+@media(max-width:860px){.g3,.two{grid-template-columns:1fr}.gal{grid-template-columns:repeat(2,1fr)}.portrait{max-width:380px}}
+@media(max-width:760px){.burger{display:block}nav{position:absolute;left:0;right:0;top:68px;background:var(--bg);border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .35s}nav.open{max-height:420px}nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1.25rem 1.2rem}nav a{display:block;padding:.8rem 0}.btn{width:100%;text-align:center}.row{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+<noscript><style>.rv{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<header><div class="wrap bar">
+ <a class="logo" href="#home">SALON <em>LUMIÈRE</em></a>
+ <button class="burger" aria-label="Menu openen" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+ <nav id="menu" aria-label="Hoofdmenu"><ul>
+  <li><a href="#behandelingen">Behandelingen</a></li><li><a href="#prijzen">Prijzen</a></li><li><a href="#over">Over de salon</a></li><li><a href="#galerij">Galerij</a></li><li><a href="#contact">Contact</a></li>
+  <li><a class="btn" href="#afspraak">Afspraak maken</a></li></ul></nav>
+</div></header>
+<main>
+<section class="hero" id="home">
+ <svg viewBox="0 0 400 400" fill="none" stroke="#f3d9bf" stroke-width="1.4" aria-hidden="true"><circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="140"/><path d="M120 330c-40-90-10-210 80-230s150 70 100 170c-20 40-10 70-30 100"/><path d="M150 330c-30-70-5-160 60-175s110 50 75 125"/></svg>
+ <div class="wrap"><p class="eyebrow" style="color:#e8c3a0;margin:0 0 1rem">Kapsalon · Zaandam</p>
+  <h1>Haar met karakter, aandacht voor jou.</h1>
+  <p>Knippen, kleuren en verzorgen in een warme, rustige salon. Met persoonlijk advies en de tijd die je verdient.</p>
+  <div class="row"><a class="btn" href="#afspraak">Maak een afspraak</a><a class="btn line" href="#prijzen">Bekijk de prijslijst</a></div></div>
+</section>
+
+<section id="behandelingen"><div class="wrap"><p class="eyebrow rv">Behandelingen</p><h2 class="rv">Alles voor jouw haar</h2><p class="lead rv">Van een frisse knipbeurt tot een complete kleurverandering. Altijd afgestemd op jouw haartype en wensen.</p>
+ <div class="grid g3">
+  <div class="card rv"><h3>Knippen &amp; stylen</h3><p>Dames, heren en kinderen. Inclusief wassen, advies en föhnen.</p></div>
+  <div class="card rv"><h3>Kleuren &amp; highlights</h3><p>Natuurlijke kleuren, balayage en highlights met zachte, verzorgende producten.</p></div>
+  <div class="card rv"><h3>Haarverzorging</h3><p>Dieptebehandelingen en keratinekuren voor glans en herstel.</p></div>
+  <div class="card rv"><h3>Bruidskapsels</h3><p>Een proefsessie vooraf en een kapsel dat de hele dag blijft zitten.</p></div>
+  <div class="card rv"><h3>Opsteekkapsels</h3><p>Voor feesten en bijzondere avonden, van los-elegant tot klassiek.</p></div>
+  <div class="card rv"><h3>Kleuradvies</h3><p>Een gratis kennismakingsgesprek voordat je aan een grote verandering begint.</p></div>
+ </div></div></section>
+
+<section id="prijzen" class="alt"><div class="wrap"><p class="eyebrow rv">Prijslijst</p><h2 class="rv">Duidelijke prijzen</h2>
+ <div class="prices rv">
+  <div class="pr"><b>Knippen dames</b><small>incl. wassen en föhnen</small><i></i><span>€ 48</span></div>
+  <div class="pr"><b>Knippen heren</b><small>incl. wassen</small><i></i><span>€ 32</span></div>
+  <div class="pr"><b>Knippen kind</b><small>t/m 12 jaar</small><i></i><span>€ 22</span></div>
+  <div class="pr"><b>Föhnen &amp; stylen</b><i></i><span>€ 29</span></div>
+  <div class="pr"><b>Uitgroeikleuring</b><small>vanaf</small><i></i><span>€ 62</span></div>
+  <div class="pr"><b>Highlights / balayage</b><small>vanaf</small><i></i><span>€ 95</span></div>
+  <div class="pr"><b>Haarverzorgingskuur</b><i></i><span>€ 24</span></div>
+  <div class="pr"><b>Bruidskapsel</b><small>incl. proefsessie</small><i></i><span>€ 145</span></div>
+ </div><p class="lead rv" style="margin-top:1.2rem;font-size:.9rem">Prijzen in dit fictieve concept zijn voorbeelden. Bij lang of dik haar kan een toeslag gelden.</p></div></section>
+
+<section id="over"><div class="wrap two"><div class="portrait rv" role="img" aria-label="Sfeerbeeld van de salon"><svg viewBox="0 0 400 200" fill="none" stroke="#fff" stroke-width="1.5"><path d="M0 190c60-90 120-90 200-30s140 30 200-60"/><path d="M0 160c70-70 130-70 200-20s140 20 200-40"/></svg></div>
+ <div><p class="eyebrow rv">Over de salon</p><h2 class="rv">Een salon waar je tot rust komt</h2><p class="lead rv">Salon Lumière is een kleine, persoonlijke kapsalon in hartje Zaandam. Hier draait het om rustig luisteren, eerlijk adviseren en een resultaat waar je je prettig bij voelt. Zonder haast en met kwaliteitsproducten.</p>
+ <div class="facts rv"><div><b>12</b><span>jaar ervaring</span></div><div><b>4,9</b><span>gemiddelde beoordeling*</span></div><div><b>1</b><span>vaste kapper voor jou</span></div></div><p class="lead" style="font-size:.8rem;margin-top:.8rem">* Fictief voorbeeld voor deze demo.</p></div></div></section>
+
+<section id="galerij" class="alt"><div class="wrap"><p class="eyebrow rv">Fotogalerij</p><h2 class="rv">Een indruk van ons werk</h2>
+ <div class="gal rv"><div><span>Balayage</span></div><div><span>Zacht blond</span></div><div><span>Diep koper</span></div><div><span>Bob</span></div><div><span>Glans</span></div><div><span>Bruid</span></div></div>
+ <p class="lead" style="font-size:.85rem;margin-top:1rem">Illustratieve beelden. Bij een echte klant vervang ik deze door eigen foto’s van de salon.</p></div></section>
+
+<section id="afspraak"><div class="wrap two"><div><p class="eyebrow rv">Afspraak</p><h2 class="rv">Plan jouw afspraak</h2><p class="lead rv">Kies een behandeling en een moment. Je ontvangt zo snel mogelijk een bevestiging. Dit is een demo; er wordt niets verstuurd.</p></div>
+ <form class="rv" id="af" novalidate>
+  <label>Naam<input name="n" required autocomplete="name"></label>
+  <label>Behandeling<select name="b" required><option value="">Kies…</option><option>Knippen dames</option><option>Knippen heren</option><option>Kleuren</option><option>Bruidskapsel</option></select></label>
+  <label>Datum<input type="date" name="d" id="dt" required></label>
+  <label>Tijd<select name="t" id="tm" required></select></label>
+  <p id="msg" role="status" aria-live="polite"></p><button class="btn" type="submit">Afspraak aanvragen</button></form></div></section>
+
+<section id="contact" class="alt"><div class="wrap two"><div class="info"><p class="eyebrow rv">Contact</p><h2 class="rv">Kom langs</h2>
+ <p class="rv">Voorbeeldstraat 12<br>1500 AA Zaandam</p><p class="rv">Telefoon: <a href="tel:+31750000000">075 000 00 00</a><br>E-mail: <a href="mailto:info@salonlumiere.example">info@salonlumiere.example</a></p></div>
+ <div class="rv"><h3 style="font-size:1.6rem">Openingstijden</h3><ul class="hours" id="hrs"></ul></div></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Salon Lumière · fictief demo-concept</span><a href="../index.html#portfolio">← Terug naar VEYRO Designs</a></div></footer>
+<script>
+(function(){
+var H=[["Maandag",null],["Dinsdag",["09:00","18:00"]],["Woensdag",["09:00","18:00"]],["Donderdag",["09:00","21:00"]],["Vrijdag",["09:00","18:00"]],["Zaterdag",["09:00","17:00"]],["Zondag",null]];
+var td=(new Date().getDay()+6)%7,ul=document.getElementById('hrs');
+H.forEach(function(h,i){var li=document.createElement('li');if(i===td)li.className='today';li.innerHTML='<span>'+h[0]+'</span><span'+(h[1]?'':' class="closed"')+'>'+(h[1]?h[1][0]+' – '+h[1][1]:'Gesloten')+'</span>';ul.appendChild(li)});
+var b=document.querySelector('.burger'),nav=document.getElementById('menu');
+function tg(o){nav.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Menu sluiten':'Menu openen')}
+b.onclick=function(){tg(!nav.classList.contains('open'))};nav.onclick=function(e){if(e.target.tagName==='A')tg(false)};
+var dt=document.getElementById('dt'),tm=document.getElementById('tm'),msg=document.getElementById('msg');
+var t=new Date();dt.min=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);
+function slots(){var v=dt.value;tm.innerHTML='<option value="">Kies een datum…</option>';msg.textContent='';if(!v)return;
+ var i=(new Date(v+'T12:00').getDay()+6)%7,h=H[i][1];
+ if(!h){msg.textContent='Op '+H[i][0].toLowerCase()+' zijn we gesloten. Kies een andere dag.';return}
+ tm.innerHTML='<option value="">Kies een tijd…</option>';var m=h[0].split(':')[0]*60,e=h[1].split(':')[0]*60-45;
+ for(;m<=e;m+=45){var s=('0'+Math.floor(m/60)).slice(-2)+':'+('0'+m%60).slice(-2);tm.innerHTML+='<option>'+s+'</option>'}}
+dt.onchange=slots;slots();
+document.getElementById('af').onsubmit=function(e){e.preventDefault();var f=e.target;
+ if(!f.n.value||!f.b.value||!f.d.value||!f.t.value){msg.textContent='Vul alle velden in om je afspraak aan te vragen.';return}
+ msg.textContent='Bedankt '+f.n.value+'! (Demo) Je aanvraag voor '+f.b.value.toLowerCase()+' op '+f.d.value+' om '+f.t.value+' is genoteerd.';f.reset();slots();msg.textContent='Bedankt! (Demo) Je aanvraag is genoteerd.'};
+var els=[].slice.call(document.querySelectorAll('.rv'));function show(x){x.classList.add('in')}
+function now(){els.forEach(function(x){if(x.getBoundingClientRect().top<innerHeight*.92)show(x)})}
+if('IntersectionObserver'in window){var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting||x.boundingClientRect.top<0){show(x.target);io.unobserve(x.target)}})},{rootMargin:'0px 0px -6% 0px'});els.forEach(function(x){io.observe(x)})}else els.forEach(show);
+addEventListener('scroll',now,{passive:true});addEventListener('load',now);now();setTimeout(now,400);
+document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(){var s=document.querySelector(a.getAttribute('href'));if(s)s.querySelectorAll('.rv').forEach(show)})});
+})();
+</script>
+</body></html>
