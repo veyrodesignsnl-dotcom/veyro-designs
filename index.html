@@ -4,11 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>VEYRO Designs | Websites voor kappers, barbershops en lokale ondernemers</title>
-<meta name="description" content="VEYRO Designs maakt moderne, professionele websites voor kappers, barbershops en lokale ondernemers.">
+<link rel="canonical" href="https://veyrodesigns.nl/">
+<meta name="description" content="VEYRO Designs is een onafhankelijke webdesignstudio. Ik maak moderne, professionele websites voor kappers, barbershops en lokale ondernemers.">
 <meta name="theme-color" content="#0b0c0f">
 <meta property="og:title" content="VEYRO Designs | Professionele websites">
 <meta property="og:description" content="Webdesign voor kappers, barbershops en lokale ondernemers.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://veyrodesigns.nl/">
+<meta property="og:locale" content="nl_NL">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%91%3C/text%3E%3C/svg%3E">
 <style>
 :root{--blk:#0b0c0f;--gold:#D2B278;--cr:#F5F2EC;--gd:#8A6B33;--lbg:#F5F2EC;--lfg:#111111;--lmut:#5c574e;--card:#FFFFFF;--line:rgba(17,17,17,.14);
@@ -171,7 +174,7 @@ dialog::backdrop{background:rgba(0,0,0,.78)}
 .need{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:1.8rem 2rem;margin-top:2.4rem}
 .need h3{font-size:1.5rem;margin-bottom:.8rem}
 .need ul{margin:0;padding-left:1.2rem;display:grid;gap:.4rem;color:var(--lmut)}
-.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
 .rv.in{opacity:1;transform:none}
 
 @media(max-width:900px){
@@ -195,7 +198,7 @@ dialog::backdrop{background:rgba(0,0,0,.78)}
  .rv,.hero h1,.hero .sub,.cta{opacity:1;transform:none}
 }
 
-/* Uitgebreide portfolio met drie doorklikbare demo’s */
+/* Uitgebreide portfolio met zeven doorklikbare demo’s */
 .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
 .portfolio-thumb{display:flex;flex-direction:column;min-height:250px;margin:12px;border-radius:13px;padding:17px 19px;background:var(--thumb-bg);color:var(--thumb-fg);text-decoration:none;overflow:hidden;position:relative;isolation:isolate}
 .portfolio-thumb::after{content:"";position:absolute;width:220px;height:220px;border:1px solid var(--thumb-accent);border-radius:50%;right:-72px;bottom:-80px;opacity:.5;z-index:-1;box-shadow:0 0 0 35px color-mix(in srgb,var(--thumb-accent) 9%,transparent),0 0 0 75px color-mix(in srgb,var(--thumb-accent) 5%,transparent)}
@@ -218,7 +221,7 @@ dialog::backdrop{background:rgba(0,0,0,.78)}
 @keyframes glow{to{transform:translate(-6%,5%) scale(1.15)}}
 header{transition:background .3s,box-shadow .3s}header.scrolled{background:rgba(11,12,15,.96);box-shadow:0 10px 30px -18px #000}
 .btn{position:relative;overflow:hidden}.btn-gold:hover{box-shadow:0 10px 26px -10px rgba(210,178,120,.7)}
-.rv{transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv{transition:opacity .55s cubic-bezier(.2,.7,.2,1),transform .55s cubic-bezier(.2,.7,.2,1)}
 .studio{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:2rem;transition:transform .35s,box-shadow .35s}.studio:hover{transform:translateY(-4px);box-shadow:0 22px 50px -26px rgba(0,0,0,.45)}
 .studio h3{font-size:1.9rem;margin-bottom:.6rem}.studio p{color:var(--lmut)}
 .facts{list-style:none;padding:0;margin:1.6rem 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;border-top:1px solid var(--line);padding-top:1.4rem}
@@ -227,25 +230,11 @@ header{transition:background .3s,box-shadow .3s}header.scrolled{background:rgba(
 .plan.best{transform:translateY(-8px)}.plan.best:hover{transform:translateY(-14px)}
 .pcard .portfolio-thumb::after,.thumb-pill{transition:transform .6s ease}.pcard:hover .portfolio-thumb::after{transform:scale(1.18)}.pcard:hover .thumb-pill{transform:translateX(5px)}
 .own{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;margin-top:2rem;padding:1.8rem 2rem;border:1px dashed rgba(210,178,120,.5);border-radius:20px}.own h3{font-size:1.6rem;margin-bottom:.3rem}.own p{color:rgba(245,242,236,.7)}
-.video-box{margin-top:3rem;aspect-ratio:16/9;border:1px solid rgba(210,178,120,.35);border-radius:22px;overflow:hidden;background:linear-gradient(150deg,#1b1b1f,#0b0c0f)}
-.video-box video,.video-box iframe{width:100%;height:100%;border:0;display:block}
-.vph{height:100%;display:grid;place-content:center;justify-items:center;gap:1rem;color:rgba(245,242,236,.65);padding:1rem;text-align:center}
-.play{width:78px;height:78px;border-radius:50%;border:1.5px solid var(--gold);position:relative;animation:pulse 2.6s ease-out infinite}.play::after{content:"";position:absolute;left:31px;top:24px;border:15px solid transparent;border-left:22px solid var(--gold)}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(210,178,120,.4)}100%{box-shadow:0 0 0 26px transparent}}
 #formmsg{min-height:1.4em;margin:.2rem 0 .8rem;font-size:.95rem}#formmsg.ok{color:var(--gold)}
 @media(max-width:900px){.plan.best,.plan.best:hover{transform:none}.own{flex-direction:column;align-items:stretch}}
-
-/* Portfolio: drie premium projecten */
-.cards{counter-reset:p;gap:1.6rem;align-items:stretch}
-.pcard{counter-increment:p;display:flex;flex-direction:column;position:relative}
-.pcard .portfolio-thumb{min-height:330px;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.pcard:hover .portfolio-thumb{transform:scale(.985)}
-.pcard .portfolio-thumb::before{content:"0" counter(p);position:absolute;left:19px;bottom:8px;font:500 4.2rem/1 var(--serif);color:transparent;-webkit-text-stroke:1px var(--thumb-accent);opacity:.55;z-index:-1}
-.pcard .pbody{flex:1;min-height:0}
-@media(max-width:980px){.cards{grid-template-columns:1fr;max-width:640px;margin-inline:auto}.pcard .portfolio-thumb{min-height:290px}}
 </style>
 <noscript><style>.rv,.hero h1,.hero .sub,.cta{opacity:1!important;transform:none!important}
-/* Uitgebreide portfolio met drie doorklikbare demo’s */
+/* Uitgebreide portfolio met zeven doorklikbare demo’s */
 .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
 .portfolio-thumb{display:flex;flex-direction:column;min-height:250px;margin:12px;border-radius:13px;padding:17px 19px;background:var(--thumb-bg);color:var(--thumb-fg);text-decoration:none;overflow:hidden;position:relative;isolation:isolate}
 .portfolio-thumb::after{content:"";position:absolute;width:220px;height:220px;border:1px solid var(--thumb-accent);border-radius:50%;right:-72px;bottom:-80px;opacity:.5;z-index:-1;box-shadow:0 0 0 35px color-mix(in srgb,var(--thumb-accent) 9%,transparent),0 0 0 75px color-mix(in srgb,var(--thumb-accent) 5%,transparent)}
@@ -262,7 +251,7 @@ header{transition:background .3s,box-shadow .3s}header.scrolled{background:rgba(
   <button class="burger" aria-label="Menu openen" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   <nav id="menu" aria-label="Hoofdmenu">
    <ul>
-    <li><a href="#over-ons">Over ons</a></li>
+    <li><a href="#over-mij">Over mij</a></li>
     <li><a href="#prijzen">Diensten en prijzen</a></li>
     <li><a href="#portfolio">Portfolio</a></li>
     <li><a href="#werkwijze">Werkwijze</a></li>
@@ -278,23 +267,23 @@ header{transition:background .3s,box-shadow .3s}header.scrolled{background:rgba(
  <div class="mono" aria-hidden="true">V</div>
  <div class="wrap">
   <h1>Jouw bedrijf verdient een sterke online uitstraling.</h1>
-  <p class="sub">Wij bouwen moderne, professionele websites voor kappers, barbershops en lokale ondernemers. Betaalbaar, persoonlijk en met oog voor detail.</p>
+  <p class="sub">Ik bouw moderne, professionele websites voor kappers, barbershops en lokale ondernemers. Betaalbaar, persoonlijk en met oog voor detail.</p>
   <div class="cta">
    <a class="btn btn-gold" href="#contact">Vraag een website aan</a>
-   <a class="btn btn-line" href="#portfolio">Bekijk ons werk</a>
+   <a class="btn btn-line" href="#portfolio">Bekijk mijn werk</a>
   </div>
  </div>
 </section>
 
-<section class="light" id="over-ons">
+<section class="light" id="over-mij">
  <div class="wrap">
-  <h2 class="sec-h rv">Eén studio, één duidelijke visie.</h2>
+  <h2 class="sec-h rv">Eén ontwerper, één duidelijke visie.</h2>
   <div class="about">
-   <div class="studio rv"><h3>VEYRO Designs</h3><p>Een onafhankelijk webdesignstudio voor kappers, barbershops en lokale ondernemers. Wij ontwerpen en bouwen websites die er verzorgd uitzien, snel laden en klanten naar jouw deur brengen.</p><ul class="facts"><li><b>3</b><span>demo-concepten</span></li><li><b>3</b><span>heldere pakketten</span></li><li><b>1</b><span>vast aanspreekpunt</span></li></ul></div>
+   <div class="studio rv"><h3>VEYRO Designs</h3><p>Een onafhankelijke webdesignstudio voor kappers, barbershops en lokale ondernemers. Ik ontwerp en bouw persoonlijk websites die er verzorgd uitzien, snel laden en klanten naar jouw deur brengen.</p><ul class="facts"><li><b>7</b><span>demo-concepten</span></li><li><b>3</b><span>heldere pakketten</span></li><li><b>1</b><span>vast aanspreekpunt</span></li></ul></div>
    <div class="pillars rv">
-    <div><h3>AI-tools als hulpmiddel</h3><p>We gebruiken slimme AI-tools om sneller te werken en meer ideeën te verkennen, zodat jij sneller resultaat ziet.</p></div>
-    <div><h3>Eigen ontwerp</h3><p>Elke website wordt door ons zelf vormgegeven en afgewerkt. Geen kant-en-klaar sjabloon, maar een stijl die bij jouw zaak past.</p></div>
-    <div><h3>Persoonlijke aandacht</h3><p>Je hebt direct contact met ons team. Korte lijnen, duidelijke afspraken en een website waar jij blij mee bent.</p></div>
+    <div><h3>AI-tools als hulpmiddel</h3><p>Ik gebruik slimme AI-tools als hulpmiddel om sneller te werken en meer ideeën te verkennen, zodat jij sneller resultaat ziet.</p></div>
+    <div><h3>Eigen ontwerp</h3><p>Elke website wordt door mij zelf vormgegeven en afgewerkt. Geen kant-en-klaar sjabloon, maar een stijl die bij jouw zaak past.</p></div>
+    <div><h3>Persoonlijke aandacht</h3><p>Je hebt rechtstreeks persoonlijk contact met mij. Korte lijnen, duidelijke afspraken en een website waar jij blij mee bent.</p></div>
    </div>
   </div>
  </div>
@@ -303,11 +292,11 @@ header{transition:background .3s,box-shadow .3s}header.scrolled{background:rgba(
 <section class="light" id="prijzen" style="padding-top:0">
  <div class="wrap">
   <h2 class="sec-h rv">Diensten en prijzen</h2>
-  <p class="lead rv">Kies het pakket dat bij jouw bedrijf past. Alle prijzen zijn vanafprijzen; de definitieve prijs bespreken we samen tijdens de kennismaking.</p>
+  <p class="lead rv">Kies het pakket dat bij jouw bedrijf past. Alle prijzen zijn vanafprijzen; de definitieve prijs bespreek ik samen met jou tijdens de kennismaking.</p>
   <div class="plans"><article class="plan rv"><h3>Starter</h3><p class="for">Snel en betaalbaar online staan.</p><div class="price"><small>vanaf</small>€150</div><p class="inc">Inbegrepen:</p><ul><li>1 pagina met alle essentiële info</li><li>Mobielvriendelijk ontwerp</li><li>Contactknop (mail, WhatsApp of bellen)</li><li>Basisinstellingen voor Google</li><li>1 correctieronde</li></ul><a class="btn btn-dk" href="#contact" data-plan="Starter — vanaf €150">Offerte aanvragen</a></article><article class="plan best rv"><span class="badge">Meest gekozen</span><h3>Business</h3><p class="for">Een complete website voor je bedrijf.</p><div class="price"><small>vanaf</small>€299</div><p class="inc">Alles uit Starter, plus:</p><ul><li>Tot 5 pagina’s</li><li>Werkend contactformulier</li><li>Openingstijden en locatie</li><li>Subtiele animaties</li><li>2 correctierondes</li></ul><a class="btn btn-gold" href="#contact" data-plan="Business — vanaf €299">Offerte aanvragen</a></article><article class="plan rv"><h3>Premium</h3><p class="for">Maximale uitstraling en ruimte voor beeld.</p><div class="price"><small>vanaf</small>€500</div><p class="inc">Alles uit Business, plus:</p><ul><li>Tot 8 pagina’s</li><li>Fotogalerij</li><li>Ruimte voor een promotievideo</li><li>Offerte- of afspraakaanvraag op maat</li><li>3 correctierondes</li></ul><a class="btn btn-dk" href="#contact" data-plan="Premium — vanaf €500">Offerte aanvragen</a></article></div>
   <div class="extras">
-   <div class="note rv"><h3>Onderhoud (optioneel)</h3><p>Wil je dat wij je website bijhouden? Dat kan vanaf €20 per maand.</p></div>
-   <div class="note rv"><h3>Wat niet is inbegrepen</h3><p>Domeinnaam, hosting en extra diensten zijn niet inbegrepen. Daar maken we vooraf duidelijke afspraken over.</p></div>
+   <div class="note rv"><h3>Extra werkzaamheden: €20 per uur</h3><p>Wil je iets laten doen buiten je gekozen pakket, zoals aanpassingen of onderhoud achteraf? Dat reken ik af tegen €20 per uur. Ik geef vooraf altijd een inschatting van de uren.</p></div>
+   <div class="note rv"><h3>Wat niet is inbegrepen</h3><p>Domeinnaam, hosting en extra werkzaamheden buiten je pakket zijn niet inbegrepen. Daar maak ik vooraf duidelijke afspraken over.</p></div>
   </div>
  </div>
 </section>
@@ -315,43 +304,46 @@ header{transition:background .3s,box-shadow .3s}header.scrolled{background:rgba(
 <section class="dark" id="portfolio">
  <div class="wrap">
   <h2 class="sec-h rv">Portfolio</h2>
-  <p class="lead rv">Ontdek drie verschillende websiteconcepten. Klik op een project om een uitgebreide voorbeeldwebsite te bekijken. Dit zijn geen bestaande klanten.</p>
+  <p class="lead rv">Ontdek zeven verschillende websiteconcepten. Klik op een project om een uitgebreide voorbeeldwebsite te bekijken. Dit zijn geen bestaande klanten.</p>
      <div class="cards">
-<article class="pcard rv"><a class="portfolio-thumb" href="demos/barbershop.html" aria-label="Bekijk demo Barbershop" style="--thumb-bg:#111111;--thumb-accent:#e4c38b;--thumb-fg:#f7f1e7"><span class="thumb-top"><b>NOIR BARBER</b><span>MENU &nbsp; · &nbsp; CONTACT</span></span><span class="thumb-hero"><span class="thumb-eyebrow">CONCEPT / BARBERSHOP</span><strong>Precision in every detail.</strong><span class="thumb-pill">ONTDEK MEER ↗</span></span></a><div class="pbody"><span class="tag">Demo · fictief concept</span><h3>Barbershop</h3><p>Donker, strak en premium. Een premium barbershopconcept met diensten, openingstijden en een duidelijke route naar reserveren.</p><a class="btn btn-line demo" href="demos/barbershop.html">Bekijk volledige demo ↗</a></div></article>
-<article class="pcard rv"><a class="portfolio-thumb" href="demos/personal-trainer.html" aria-label="Bekijk demo Personal trainer" style="--thumb-bg:#111b20;--thumb-accent:#b9f264;--thumb-fg:#f4f8f4"><span class="thumb-top"><b>FORM COACHING</b><span>MENU &nbsp; · &nbsp; CONTACT</span></span><span class="thumb-hero"><span class="thumb-eyebrow">CONCEPT / PERSONAL TRAINER</span><strong>Build strength. Find balance.</strong><span class="thumb-pill">ONTDEK MEER ↗</span></span></a><div class="pbody"><span class="tag">Demo · fictief concept</span><h3>Personal trainer</h3><p>Sportief, energiek en modern. Een krachtige coachesite met trajecten, trainingsfilosofie en een intake-aanvraag.</p><a class="btn btn-line demo" href="demos/personal-trainer.html">Bekijk volledige demo ↗</a></div></article>
-<article class="pcard rv"><a class="portfolio-thumb" href="demos/autodetailing.html" aria-label="Bekijk demo Autodetailing" style="--thumb-bg:#0c1118;--thumb-accent:#a9c1d2;--thumb-fg:#eef4f8"><span class="thumb-top"><b>OBSIDIAN AUTO</b><span>MENU &nbsp; · &nbsp; CONTACT</span></span><span class="thumb-hero"><span class="thumb-eyebrow">CONCEPT / AUTODETAILING</span><strong>Every finish tells a story.</strong><span class="thumb-pill">ONTDEK MEER ↗</span></span></a><div class="pbody"><span class="tag">Demo · fictief concept</span><h3>Autodetailing</h3><p>Donker, technisch en exclusief. Een hoogwaardige detailingwebsite met behandelingen en een heldere offerte-aanvraag.</p><a class="btn btn-line demo" href="demos/autodetailing.html">Bekijk volledige demo ↗</a></div></article>
-   </div>
-<p class="fine">Alle drie de projecten zijn fictieve ontwerpen ter illustratie. De namen, teksten en afbeeldingen zijn voorbeelden; er zijn nog geen echte klanten of actieve reserveringssystemen.</p><div class="own rv"><div><h3>Jouw project hier?</h3><p>Dit is plek voor jouw website. Vertel ons over je bedrijf en ontvang een vrijblijvende offerte.</p></div><a class="btn btn-gold" href="#contact">Start jouw project</a></div>
+<article class="pcard rv"><a class="portfolio-thumb" href="demos/barbershop.html" aria-label="Bekijk demo Barbershop" style="--thumb-bg:#111111;--thumb-accent:#e4c38b;--thumb-fg:#f7f1e7"><span class="thumb-top"><b>NOIR BARBER</b><span>MENU &nbsp; · &nbsp; CONTACT</span></span><span class="thumb-hero"><span class="thumb-eyebrow">CONCEPT / BARBERSHOP</span><strong>Vakwerk in elk detail.</strong><span class="thumb-pill">ONTDEK MEER ↗</span></span></a><div class="pbody"><span class="tag">Demo · fictief concept</span><h3>Barbershop</h3><p>Donker, strak en premium. Een premium barbershopconcept met diensten, openingstijden en een duidelijke route naar reserveren.</p><a class="btn btn-line demo" href="demos/barbershop.html">Bekijk volledige demo ↗</a></div></article>
+<article class="pcard rv"><a class="portfolio-thumb" href="demos/kapsalon.html" aria-label="Bekijk demo Kapsalon" style="--thumb-bg:#f2e8dc;--thumb-accent:#503b32;--thumb-fg:#fffaf4"><span class="thumb-top"><b>ATELIER HAIR</b><span>MENU &nbsp; · &nbsp; CONTACT</span></span><span class="thumb-hero"><span class="thumb-eyebrow">CONCEPT / KAPSALON</span><strong>Jouw haar, jouw stijl.</strong><span class="thumb-pill">ONTDEK MEER ↗</span></span></a><div class="pbody"><span class="tag">Demo · fictief concept</span><h3>Kapsalon</h3><p>Zacht, elegant en editorial. Een verfijnd salonconcept met een elegante uitstraling en ruimte voor een lookbook.</p><a class="btn btn-line demo" href="demos/kapsalon.html">Bekijk volledige demo ↗</a></div></article>
+<article class="pcard rv"><a class="portfolio-thumb" href="demos/restaurant.html" aria-label="Bekijk demo Restaurant" style="--thumb-bg:#201913;--thumb-accent:#d8ad73;--thumb-fg:#f9f0e4"><span class="thumb-top"><b>EMBER TABLE</b><span>MENU &nbsp; · &nbsp; CONTACT</span></span><span class="thumb-hero"><span class="thumb-eyebrow">CONCEPT / RESTAURANT</span><strong>Een avond om te onthouden.</strong><span class="thumb-pill">ONTDEK MEER ↗</span></span></a><div class="pbody"><span class="tag">Demo · fictief concept</span><h3>Restaurant</h3><p>Warm, gastronomisch en sfeervol. Een sfeervolle restaurantsite met menukaart, sfeerbeelden en reserveringsinformatie.</p><a class="btn btn-line demo" href="demos/restaurant.html">Bekijk volledige demo ↗</a></div></article>
+<article class="pcard rv"><a class="portfolio-thumb" href="demos/personal-trainer.html" aria-label="Bekijk demo Personal trainer" style="--thumb-bg:#111b20;--thumb-accent:#b9f264;--thumb-fg:#f4f8f4"><span class="thumb-top"><b>FORM COACHING</b><span>MENU &nbsp; · &nbsp; CONTACT</span></span><span class="thumb-hero"><span class="thumb-eyebrow">CONCEPT / PERSONAL TRAINER</span><strong>Bouw aan jouw kracht.</strong><span class="thumb-pill">ONTDEK MEER ↗</span></span></a><div class="pbody"><span class="tag">Demo · fictief concept</span><h3>Personal trainer</h3><p>Sportief, energiek en modern. Een krachtige coachesite met trajecten, trainingsfilosofie en een intake-aanvraag.</p><a class="btn btn-line demo" href="demos/personal-trainer.html">Bekijk volledige demo ↗</a></div></article>
+<article class="pcard rv"><a class="portfolio-thumb" href="demos/autodetailing.html" aria-label="Bekijk demo Autodetailing" style="--thumb-bg:#0c1118;--thumb-accent:#a9c1d2;--thumb-fg:#eef4f8"><span class="thumb-top"><b>OBSIDIAN AUTO</b><span>MENU &nbsp; · &nbsp; CONTACT</span></span><span class="thumb-hero"><span class="thumb-eyebrow">CONCEPT / AUTODETAILING</span><strong>Elke glans vertelt een verhaal.</strong><span class="thumb-pill">ONTDEK MEER ↗</span></span></a><div class="pbody"><span class="tag">Demo · fictief concept</span><h3>Autodetailing</h3><p>Donker, technisch en exclusief. Een hoogwaardige detailingwebsite met behandelingen en een heldere offerte-aanvraag.</p><a class="btn btn-line demo" href="demos/autodetailing.html">Bekijk volledige demo ↗</a></div></article>
+<article class="pcard rv"><a class="portfolio-thumb" href="demos/schoonmaak.html" aria-label="Bekijk demo Schoonmaakbedrijf" style="--thumb-bg:#edf5f8;--thumb-accent:#146782;--thumb-fg:#ffffff"><span class="thumb-top"><b>CLEARSPACE</b><span>MENU &nbsp; · &nbsp; CONTACT</span></span><span class="thumb-hero"><span class="thumb-eyebrow">CONCEPT / SCHOONMAAKBEDRIJF</span><strong>Een frisse ruimte. Een beter gevoel.</strong><span class="thumb-pill">ONTDEK MEER ↗</span></span></a><div class="pbody"><span class="tag">Demo · fictief concept</span><h3>Schoonmaakbedrijf</h3><p>Fris, licht en betrouwbaar. Een toegankelijke dienstensite met een rustige uitstraling en een offerteknop.</p><a class="btn btn-line demo" href="demos/schoonmaak.html">Bekijk volledige demo ↗</a></div></article>
+   <article class="pcard rv"><a class="portfolio-thumb" href="demos/salon.html" aria-label="Bekijk demo Salon Lumière" style="--thumb-bg:#f4e9df;--thumb-accent:#a4583a;--thumb-fg:#3a241b"><span class="thumb-top"><b>SALON LUMIÈRE</b><span>MENU &nbsp; · &nbsp; CONTACT</span></span><span class="thumb-hero"><span class="thumb-eyebrow">CONCEPT / KAPSALON</span><strong>Warm, verzorgd en jezelf.</strong><span class="thumb-pill">ONTDEK MEER ↗</span></span></a><div class="pbody"><span class="tag">Demo · fictief concept</span><h3>Kapsalon (nieuw)</h3><p>Warm, modern en uitnodigend. Een complete kapsalonsite met behandelingen, prijslijst, galerij en een afspraakknop.</p><a class="btn btn-line demo" href="demos/salon.html">Bekijk volledige demo ↗</a></div></article>
+</div>
+<p class="fine">Alle zeven projecten zijn fictieve ontwerpen ter illustratie. De namen, teksten en afbeeldingen zijn voorbeelden; er zijn nog geen echte klanten of actieve reserveringssystemen.</p><div class="own rv"><div><h3>Jouw project hier?</h3><p>Dit is dé plek voor jouw website. Vertel me over je bedrijf en ontvang een vrijblijvende offerte.</p></div><a class="btn btn-gold" href="#contact">Start jouw project</a></div>
  </div>
 </section>
 
-<section class="dark" id="video" style="padding-top:0"><div class="wrap"><h2 class="sec-h rv">Zie hoe wij werken</h2><p class="lead rv">Een korte kijk op onze aanpak en een demonstratie van een website.</p><div class="video-box rv" id="videobox"><div class="vph"><span class="play" aria-hidden="true"></span><p>Onze promotievideo komt hier binnenkort te staan.</p></div></div></div></section>
 
 <section class="light" id="werkwijze">
  <div class="wrap">
-  <h2 class="sec-h rv">Zo werken wij</h2>
+  <h2 class="sec-h rv">Zo werk ik</h2>
   <div class="steps">
-   <div class="step rv"><h3>Kennismaking</h3><p>We bespreken jouw bedrijf, wensen en stijl, en kiezen samen het juiste pakket. Je krijgt vooraf een duidelijke prijs en planning.</p></div>
-   <div class="step rv"><h3>Ontwerp</h3><p>We maken een ontwerp op maat dat past bij jouw zaak en jouw klanten, met jouw kleuren, teksten en foto’s.</p></div>
-   <div class="step rv"><h3>Feedback</h3><p>Jij bekijkt het resultaat en geeft aan wat je wilt aanpassen. Wij verwerken dat binnen het aantal correctierondes van jouw pakket.</p></div>
-   <div class="step rv"><h3>Oplevering</h3><p>Je ontvangt de afgewerkte website en wij leggen uit hoe je hem online zet, met of zonder onze hulp bij hosting.</p></div>
+   <div class="step rv"><h3>Kennismaking</h3><p>Ik bespreek jouw bedrijf, wensen en stijl met je en we kiezen samen het juiste pakket. Je krijgt vooraf een duidelijke prijs en planning.</p></div>
+   <div class="step rv"><h3>Ontwerp</h3><p>Ik maak een ontwerp op maat dat past bij jouw zaak en jouw klanten, met jouw kleuren, teksten en foto’s.</p></div>
+   <div class="step rv"><h3>Feedback</h3><p>Jij bekijkt het resultaat en geeft aan wat je wilt aanpassen. Ik verwerk dat binnen het aantal correctierondes van jouw pakket.</p></div>
+   <div class="step rv"><h3>Oplevering</h3><p>Je ontvangt de afgewerkte website en ik leg uit hoe je hem online zet, met of zonder mijn hulp bij hosting.</p></div>
   </div>
  </div>
 </section>
 
 <section class="light" style="padding:0 0 clamp(3rem,6vw,5rem)">
- <div class="wrap"><div class="need rv"><h3>Wat wij van jou nodig hebben</h3><ul><li>De naam en een korte omschrijving van je bedrijf</li><li>Je logo en huisstijlkleuren, als je die hebt</li><li>Foto’s van je zaak of werk, en de teksten die je op de website wilt</li><li>Voorbeelden van websites die jij mooi vindt</li></ul></div></div>
+ <div class="wrap"><div class="need rv"><h3>Wat ik van jou nodig heb</h3><ul><li>De naam en een korte omschrijving van je bedrijf</li><li>Je logo en huisstijlkleuren, als je die hebt</li><li>Foto’s van je zaak of werk, en de teksten die je op de website wilt</li><li>Voorbeelden van websites die jij mooi vindt</li></ul></div></div>
 </section>
 
 <section class="light" id="faq" style="padding-top:0">
  <div class="wrap">
   <h2 class="sec-h rv">Veelgestelde vragen</h2>
   <div class="faq rv">
-   <details><summary>Wat kost een website?</summary><p>Onze pakketten starten vanaf €150 (Starter), €299 (Business) en €500 (Premium). Onderhoud is optioneel vanaf €20 per maand. Domein, hosting en extra diensten zijn niet inbegrepen.</p></details>
-   <details><summary>Hoe lang duurt het voordat mijn website klaar is?</summary><p>Dat hangt af van het pakket en hoe snel je teksten en foto’s aanlevert. Tijdens de kennismaking spreken we een realistische planning met je af.</p></details>
-   <details><summary>Moet ik zelf hosting regelen?</summary><p>Ja, hosting en een domeinnaam zijn niet inbegrepen. We denken graag met je mee over een goede en betaalbare oplossing.</p></details>
-   <details><summary>Kan ik later nog aanpassingen laten doen?</summary><p>Binnen je pakket zitten 1 tot 3 correctierondes. Wil je daarna iets laten aanpassen of bijhouden, dan kan dat via een onderhoudsabonnement of in overleg.</p></details>
-   <details><summary>Werken jullie ook voor andere bedrijven dan kappers?</summary><p>Zeker. We richten ons op kappers, barbershops en lokale ondernemers, maar denken ook graag mee met andere kleine bedrijven.</p></details>
+   <details><summary>Wat kost een website?</summary><p>Mijn pakketten starten vanaf €150 (Starter), €299 (Business) en €500 (Premium). Extra werkzaamheden buiten je pakket kosten €20 per uur. Domein en hosting zijn niet inbegrepen.</p></details>
+   <details><summary>Hoe lang duurt het voordat mijn website klaar is?</summary><p>Dat hangt af van het pakket en hoe snel je teksten en foto’s aanlevert. Tijdens de kennismaking spreek ik een realistische planning met je af.</p></details>
+   <details><summary>Moet ik zelf hosting regelen?</summary><p>Ja, hosting en een domeinnaam zijn niet inbegrepen. Ik denk graag met je mee over een goede en betaalbare oplossing.</p></details>
+   <details><summary>Kan ik later nog aanpassingen laten doen?</summary><p>Binnen je pakket zitten 1 tot 3 correctierondes. Wil je daarna iets laten aanpassen of bijhouden, dan kan dat voor €20 per uur, altijd na vooraf overleg.</p></details>
+   <details><summary>Werk je ook voor andere bedrijven dan kappers?</summary><p>Zeker. Ik richt me op kappers, barbershops en lokale ondernemers, maar denk ook graag mee met andere kleine bedrijven.</p></details>
   </div>
  </div>
 </section>
@@ -359,12 +351,12 @@ header{transition:background .3s,box-shadow .3s}header.scrolled{background:rgba(
 <section class="dark contact" id="contact">
  <div class="wrap">
   <h2 class="sec-h rv">Klaar voor een website die past bij jouw bedrijf?</h2>
-  <p class="lead rv">Vertel ons wat je zoekt. We nemen contact met je op voor een vrijblijvende kennismaking.</p>
+  <p class="lead rv">Vertel me wat je zoekt. Ik neem persoonlijk contact met je op voor een vrijblijvende kennismaking.</p>
   <!-- Vul hieronder je e-mailadres in, bijvoorbeeld: const CONTACT_EMAIL = "naam@voorbeeld.nl"; -->
   <form class="contact-form rv" action="https://formsubmit.co/veyrodesigns.nl@gmail.com" method="POST">
    <input type="hidden" name="_subject" value="Nieuwe websiteaanvraag — VEYRO Designs">
    <input type="hidden" name="_template" value="table">
-   <input type="hidden" name="_captcha" value="true">
+   <input type="hidden" name="_captcha" value="false">
    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
    <div class="form-grid">
     <div class="field"><label for="aanvraag-naam">Naam *</label><input id="aanvraag-naam" name="Naam" autocomplete="name" required maxlength="100" placeholder="Jouw naam"></div>
@@ -376,7 +368,7 @@ header{transition:background .3s,box-shadow .3s}header.scrolled{background:rgba(
    </div>
    <div class="field"><label for="aanvraag-bericht">Wat voor website zoek je? *</label><textarea id="aanvraag-bericht" name="Bericht" required maxlength="3000" placeholder="Vertel kort over je bedrijf en wensen..."></textarea></div>
    <p id="formmsg" role="status" aria-live="polite"></p><button class="btn btn-gold" type="submit">Verstuur mijn aanvraag</button>
-   <p class="form-disclaimer">* Verplicht. Je gegevens worden via de externe formulierdienst FormSubmit naar VEYRO Designs verzonden en alleen gebruikt om je aanvraag te beantwoorden. Stuur geen gevoelige gegevens mee. Na het versturen zie je hier direct een bevestiging.</p>
+   <p class="form-disclaimer">* Verplicht. Je gegevens worden via de externe formulierdienst FormSubmit naar mij verzonden en alleen gebruikt om je aanvraag te beantwoorden. Stuur geen gevoelige gegevens mee. Na het versturen zie je hier direct een bevestiging.</p>
   </form>
   <p class="form-alt">Liever rechtstreeks mailen? <a href="mailto:veyrodesigns.nl@gmail.com?subject=Websiteaanvraag%20VEYRO%20Designs">veyrodesigns.nl@gmail.com</a></p>
   <ul class="chan" id="chan"></ul>
@@ -385,17 +377,14 @@ header{transition:background .3s,box-shadow .3s}header.scrolled{background:rgba(
 </main>
 
 <footer>
- <div class="wrap"><span>© 2026 VEYRO Designs</span><span>Websites voor lokale ondernemers · Conceptprojecten zijn geen klantopdrachten</span></div>
+ <div class="wrap"><span>© 2026 VEYRO Designs</span><span>Websites voor lokale ondernemers · Demo’s zijn conceptprojecten, geen klantopdrachten</span></div>
 </footer>
 
 
 
 <script>
 // Vul hier later je gegevens in. Lege velden worden niet getoond.
-const CONTACT_EMAIL = "veyrodesigns.nl@gmail.com"; // VUL HIER JULLIE ZAKELIJKE E-MAILADRES IN, bijvoorbeeld "contact@jouwdomein.nl"
-// Video: zet hier je bestand (bijv. "assets/promo.mp4") of een YouTube-ID neer.
-const VIDEO_MP4 = "";
-const VIDEO_YOUTUBE = "";
+const CONTACT_EMAIL = "veyrodesigns.nl@gmail.com"; // VUL HIER EVENTUEEL JE ZAKELIJKE E-MAILADRES IN, bijvoorbeeld "contact@jouwdomein.nl"
 const CONTACT_EXTRA = {whatsapp:"",instagram:"",telefoon:""}; // whatsapp: 31612345678 (zonder +), instagram: gebruikersnaam, telefoon: +31612345678
 
 (function(){
@@ -415,22 +404,25 @@ const CONTACT_EXTRA = {whatsapp:"",instagram:"",telefoon:""}; // whatsapp: 31612
  document.querySelectorAll('[data-plan]').forEach(function(a){a.addEventListener('click',function(){if(sel)sel.value=a.dataset.plan})});
  f.addEventListener('submit',function(e){
   if(f._honey&&f._honey.value){e.preventDefault();return}
-  e.preventDefault();var b=f.querySelector('button[type=submit]');b.disabled=true;b.textContent='Versturen…';st.className='';st.textContent='';
+  e.preventDefault();var b=f.querySelector('button[type=submit]');b.disabled=true;b.textContent='Versturen…';st.className='';st.style.color='';st.textContent='';
   var d={};new FormData(f).forEach(function(v,k){if(k!=='_honey'&&k!=='_captcha')d[k]=v});
   fetch('https://formsubmit.co/ajax/'+CONTACT_EMAIL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)})
   .then(function(r){return r.json()}).then(function(j){
-   if(j.success===true||j.success==='true'){f.reset();b.disabled=false;b.textContent='Verstuur mijn aanvraag';st.className='ok';st.textContent='Bedankt! Je aanvraag is verzonden. We reageren zo snel mogelijk.'}else{throw 0}})
-  .catch(function(){f.submit()});
+   if(j.success===true||j.success==='true'){f.reset();b.disabled=false;b.textContent='Verstuur mijn aanvraag';st.className='ok';st.textContent='Bedankt! Je aanvraag is verzonden. Ik reageer zo snel mogelijk, meestal binnen twee werkdagen.'}else{throw 0}})
+  .catch(function(){b.disabled=false;b.textContent='Verstuur mijn aanvraag';st.className='';st.style.color='#ff9b8a';st.textContent='Versturen lukt nu niet. Mail me gerust direct via '+CONTACT_EMAIL+'.'});
  });
- var vb=document.getElementById('videobox');
- if(typeof VIDEO_MP4!=='undefined'&&VIDEO_MP4){vb.innerHTML='<video controls playsinline preload="metadata" src="'+VIDEO_MP4+'"></video>'}
- else if(typeof VIDEO_YOUTUBE!=='undefined'&&VIDEO_YOUTUBE){vb.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+VIDEO_YOUTUBE+'" title="VEYRO Designs video" allow="encrypted-media;picture-in-picture" allowfullscreen loading="lazy"></iframe>'}
  var hd=document.querySelector('header');function sc(){hd.classList.toggle('scrolled',window.scrollY>20)}sc();window.addEventListener('scroll',sc,{passive:true});
- var els=document.querySelectorAll('.rv');
+ var els=[].slice.call(document.querySelectorAll('.rv'));
+ function show(el){el.style.transitionDelay='0ms';el.classList.add('in')}
+ function revealNow(){els.forEach(function(el){if(el.getBoundingClientRect().top<window.innerHeight*0.92)show(el)})}
  if('IntersectionObserver' in window){
-  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
-  els.forEach(function(el,i){el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
- }else{els.forEach(function(el){el.classList.add('in')})}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting||x.boundingClientRect.top<0){show(x.target);io.unobserve(x.target)}})},{threshold:0,rootMargin:'0px 0px -6% 0px'});
+  els.forEach(function(el){io.observe(el)});
+ }else{els.forEach(show)}
+ window.addEventListener('scroll',revealNow,{passive:true});window.addEventListener('resize',revealNow);window.addEventListener('load',revealNow);
+ document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(){var t=document.querySelector(a.getAttribute('href'));if(t)t.querySelectorAll('.rv').forEach(show)})});
+ if(location.hash){var t0=document.querySelector(location.hash);if(t0)t0.querySelectorAll('.rv').forEach(show)}
+ revealNow();setTimeout(revealNow,400);
 })();
 </script>
 </body>
